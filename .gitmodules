@@ -2774,6 +2774,10 @@
 	path = extensions/julia
 	url = https://github.com/JuliaEditorSupport/zed-julia.git
 
+[submodule "extensions/jumper-icons"]
+	path = extensions/jumper-icons
+	url = https://github.com/jumper-lang/jumper-zed-icons.git
+
 [submodule "extensions/just"]
 	path = extensions/just
 	url = https://github.com/jackTabsCode/zed-just.git
